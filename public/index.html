@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>HANN HD TOOLS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/">
+    <span class="brand-mark">H</span>
+    <span>HANN <b>HD TOOLS</b></span>
+  </a>
+  <span class="top-label">VIDEO METHOD</span>
+</header>
+
+<main class="page">
+
+  <section class="intro">
+    <span class="eyebrow">COMPRESSBASE METHOD</span>
+    <h1>Improve your<br><span>video experience.</span></h1>
+    <p>Upload video, pilih metode, lalu proses langsung dari browser.</p>
+  </section>
+
+  <section class="workspace">
+
+    <div class="section-heading">
+      <div>
+        <h2>Upload video</h2>
+        <p>Gunakan file MP4 untuk hasil terbaik.</p>
+      </div>
+      <span class="step">01 / 02</span>
+    </div>
+
+    <label class="dropzone" id="dropzone" for="video">
+      <input id="video" type="file" accept="video/mp4,.mp4">
+
+      <span class="upload-icon">↑</span>
+
+      <strong id="file-title">
+        Choose a video or drop it here
+      </strong>
+
+      <span class="drop-help" id="file-help">
+        MP4 format · Pilih file dari perangkat
+      </span>
+
+      <span class="choose-button">Pilih video</span>
+    </label>
+
+    <div class="file-preview" id="file-preview" hidden>
+      <div class="file-icon">MP4</div>
+      <div class="file-meta">
+        <strong id="file-name">video.mp4</strong>
+        <span id="file-size">0 MB</span>
+      </div>
+      <button id="remove-file" type="button">Hapus</button>
+    </div>
+
+    <div class="field">
+      <label for="method">Quality + FPS method</label>
+
+      <select id="method">
+        <option value="editing-news">
+          Editing News — Better (OBX)
+        </option>
+
+        <option value="zilem">
+          Nova — Beta (Patchbox)
+        </option>
+      </select>
+
+      <span class="field-note">
+        Pilih metode sesuai kebutuhan.
+      </span>
+    </div>
+
+    <button class="process-button" id="process" disabled>
+      <span id="process-label">Process video</span>
+      <span>→</span>
+    </button>
+
+    <div class="progress-area" id="progress-area" hidden>
+      <div class="progress-top">
+        <strong>Processing video</strong>
+        <span id="status-percent">Please wait</span>
+      </div>
+
+      <div class="progress-track">
+        <span id="progress-bar"></span>
+      </div>
+
+      <p id="status" role="status">
+        Menyiapkan proses...
+      </p>
+    </div>
+
+    <section class="result" id="result" hidden>
+      <h3>Video siap</h3>
+      <p>Proses selesai. Periksa hasil sebelum mengunduh.</p>
+
+      <video id="output-preview" controls playsinline></video>
+
+      <a class="download-button" id="download" href="#">
+        Download video ↓
+      </a>
+    </section>
+
+  </section>
+
+  <section class="notice">
+    <p>
+      Privasi: Pemrosesan menggunakan CompressBase Method API.
+      Periksa kebijakan layanan sebelum mengunggah video pribadi.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <span>HANN HD TOOLS</span>
+  <span>
+    Powered by
+    <a href="https://compressbase.com/" target="_blank" rel="noopener">
+      CompressBase
+    </a>
+  </span>
+</footer>
+
+<script type="module" src="/script.js"></script>
+
+</body>
+</html>
